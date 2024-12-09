@@ -83,8 +83,8 @@ services:
     image: lejianwen/rustdesk-api
     environment:
       - TZ=Asia/Shanghai
-      - RUSTDESK_API_RUSTDESK_ID_SERVER=api.example.com:21116
-      - RUSTDESK_API_RUSTDESK_RELAY_SERVER=api.example.com:21117
+      - RUSTDESK_API_RUSTDESK_ID_SERVER=api.example.com
+      - RUSTDESK_API_RUSTDESK_RELAY_SERVER=api.example.com
       - RUSTDESK_API_RUSTDESK_API_SERVER=https://api.example.com
       - RUSTDESK_API_RUSTDESK_KEY=<key>
     volumes:
