@@ -2,11 +2,11 @@ Welcome to the rustdesk-api wiki!
 
 # Running via Docker
 
-### 使用官方镜像 [Use-Docker-With-Rustdesk-Server](./Use-Docker-With-Rustdesk-Server.md)
+### 使用官方镜像 [Use-Docker-With-Rustdesk-Server](https://github.com/lejianwen/rustdesk-api/wiki/Use-Docker-With-Rustdesk-Server)
 
-### 使用官方S6镜像 [Use-Docker-With-Rustdesk-Server-S6](./Use-Docker-With-Rustdesk-Server-S6.md)
+### 使用官方S6镜像 [Use-Docker-With-Rustdesk-Server-S6](https://github.com/lejianwen/rustdesk-api/wiki/Use-Docker-With-Rustdesk-Server-S6)
 
-### HTTP反向代理 [HTTP Reverse Proxy](./HTTP-Reverse-Proxy.md)
+### HTTP反向代理 [HTTP Reverse Proxy](https://github.com/lejianwen/rustdesk-api/wiki/HTTP-Reverse-Proxy)
 
-### HTTPS反向代理 [HTTPS Reverse Proxy](./HTTPS-Reverse-Proxy.md)
+### HTTPS反向代理 [HTTPS Reverse Proxy](https://github.com/lejianwen/rustdesk-api/wiki/HTTPS-Reverse-Proxy)
 
