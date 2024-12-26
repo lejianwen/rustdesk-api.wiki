@@ -22,7 +22,7 @@
            - RELAY=<server>
            - ENCRYPTED_ONLY=1
          volumes:
-           - /data/rustdesk/server:/root
+           - /data/rustdesk/server:/data
          networks:
            - rustdesk-net
          restart: unless-stopped

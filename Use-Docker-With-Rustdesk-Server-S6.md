@@ -19,7 +19,7 @@
        - RELAY=<server[:21117]>
        - ENCRYPTED_ONLY=1
      volumes:
-       - /data/rustdesk/server:/root
+       - /data/rustdesk/server:/data
      restart: unless-stopped
    rustdesk-api:
      container_name: rustdesk-api
