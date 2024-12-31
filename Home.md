@@ -10,3 +10,4 @@ Welcome to the rustdesk-api wiki!
 
 ### HTTPS反向代理 [HTTPS Reverse Proxy](https://github.com/lejianwen/rustdesk-api/wiki/HTTPS-Reverse-Proxy)
 
+# 关于后台Rustdesk指令[Rustdesk Command](https://github.com/lejianwen/rustdesk-api/wiki/Rustdesk-Command)
