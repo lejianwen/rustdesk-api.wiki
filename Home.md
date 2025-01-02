@@ -6,6 +6,8 @@ Welcome to the rustdesk-api wiki!
 
 ### 使用官方S6镜像 [Use-Docker-With-Rustdesk-Server-S6](https://github.com/lejianwen/rustdesk-api/wiki/Use-Docker-With-Rustdesk-Server-S6)
 
+### 使用我构建的S6镜像,其中已经包含了API [Use-Docker-With-Full-S6](https://github.com/lejianwen/rustdesk-api/wiki/Use-Docker-With-Full-S6)
+
 ### HTTP反向代理 [HTTP Reverse Proxy](https://github.com/lejianwen/rustdesk-api/wiki/HTTP-Reverse-Proxy)
 
 ### HTTPS反向代理 [HTTPS Reverse Proxy](https://github.com/lejianwen/rustdesk-api/wiki/HTTPS-Reverse-Proxy)
