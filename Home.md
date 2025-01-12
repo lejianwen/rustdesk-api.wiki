@@ -6,7 +6,7 @@ Welcome to the rustdesk-api wiki!
 
 ### 使用官方S6镜像 [Use-Docker-With-Rustdesk-Server-S6](https://github.com/lejianwen/rustdesk-api/wiki/Use-Docker-With-Rustdesk-Server-S6)
 
-### 使用我构建的S6镜像,其中已经包含了API [Use-Docker-With-Full-S6](https://github.com/lejianwen/rustdesk-api/wiki/Use-Docker-With-Full-S6)
+### 使用我构建的官方S6镜像,其中已经包含了API [Use-Docker-With-Full-S6](https://github.com/lejianwen/rustdesk-api/wiki/Use-Docker-With-Full-S6)
 
 ### 使用我`fork的server端`的S6镜像,其中已经包含了API [Use-Docker-With-My-S6](https://github.com/lejianwen/rustdesk-api/wiki/Use-Docker-With-My-S6)
 
