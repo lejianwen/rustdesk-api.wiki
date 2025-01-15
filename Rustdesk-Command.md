@@ -50,5 +50,7 @@
 - s6镜像 [lejianwen/rustdesk-server-s6:latest](https://hub.docker.com/r/lejianwen/rustdesk-server-s6)
 
 
+在`lejianwen/rustdesk-api:full-s6`的基础上增加了`MUST_LOGIN`判断是否必须登录才能链接。如果想通过jwt验证token合法性,需要设置`RUSTDESK_API_JWT_KEY`
+
 
 
