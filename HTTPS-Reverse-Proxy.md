@@ -114,7 +114,7 @@
    }
    ```
 
-3. PC客户端的配置中，不要填端口
+3. 被控PC客户端的配置中，不要填端口
 
    ![image](https://github.com/user-attachments/assets/bd548b98-c98e-49a2-9872-fbeae32a07b3)
 
@@ -236,7 +236,7 @@
     }
     ```
 
-3. PC和WEB客户端的配置中，填端口
+3. 被控PC客户端和WEB客户端的配置中，填端口
 
    ![image](https://github.com/user-attachments/assets/7db1711b-97e4-4c35-b70e-c2e4eefd120a)
 
