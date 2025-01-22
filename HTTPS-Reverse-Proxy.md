@@ -236,6 +236,8 @@
     }
     ```
 
-3. PC客户端的配置中，填端口
+3. PC和WEB客户端的配置中，填端口
 
    ![image](https://github.com/user-attachments/assets/7db1711b-97e4-4c35-b70e-c2e4eefd120a)
+
+   ![image](https://github.com/user-attachments/assets/f34c4647-b73b-4849-b844-5257fb68880b)
