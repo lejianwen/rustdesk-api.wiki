@@ -53,6 +53,7 @@
          ports:
            - 80:80
            - 443:443
+           - 4443:4443 # 你自己的https端口
          volumes:
            - /data/rustdesk/nginx/conf.d:/etc/nginx/conf.d
            - /data/rustdesk/nginx/ssl:/etc/nginx/ssl
@@ -71,6 +72,7 @@
    server {
        server_name <server>;
        listen 443 ssl;
+       #listen 4443 ssl; #你自己的端口
        ssl_certificate /etc/nginx/ssl/<server>/fullchain.pem; 
        ssl_certificate_key /etc/nginx/ssl/<server>/privkey.pem; 
        location / {
@@ -113,10 +115,6 @@
        return 404; 
    }
    ```
-
-3. 被控PC客户端的配置中，不要填端口
-
-   ![image](https://github.com/user-attachments/assets/bd548b98-c98e-49a2-9872-fbeae32a07b3)
 
 <details>
 
