@@ -118,7 +118,10 @@
 
    ![image](https://github.com/user-attachments/assets/bd548b98-c98e-49a2-9872-fbeae32a07b3)
 
-# HTTPS 非`443`端口 反向代理
+<details>
+
+<summary>HTTPS 非`443`端口 反向代理（v2.6.9前）</summary>
+# HTTPS 非 443 端口 反向代理 （v2.6.9前）
 
 如果`443`端口不能使用，可以使用其他端口，这里以`4443`为例
 
@@ -241,3 +244,5 @@
    ![image](https://github.com/user-attachments/assets/7db1711b-97e4-4c35-b70e-c2e4eefd120a)
 
    ![image](https://github.com/user-attachments/assets/f34c4647-b73b-4849-b844-5257fb68880b)
+
+</details>
