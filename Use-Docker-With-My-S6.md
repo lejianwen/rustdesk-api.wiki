@@ -25,7 +25,7 @@ docker-compose.yml
        - RUSTDESK_API_RUSTDESK_ID_SERVER=<server[:21116]> #21116
        - RUSTDESK_API_RUSTDESK_RELAY_SERVER=<server[:21117]> #21117
        - RUSTDESK_API_RUSTDESK_API_SERVER=http://<server[:21114]> #21114
-       - RUSTDESK_API_KEY_FILE=/data/id_ed25519.pub
+       - RUSTDESK_API_RUSTDESK_KEY_FILE=/data/id_ed25519.pub
        - RUSTDESK_API_JWT_KEY=xxxxxx # jwt key
      volumes:
        - /data/rustdesk/server:/data  #将server的key挂载出来
