@@ -16,4 +16,6 @@ Welcome to the rustdesk-api wiki!
 
 ### 使用lucky开启HTTPS反向代理和webclient2连接 [HTTPS Reverse Proxy Via Lucky](https://github.com/lejianwen/rustdesk-api/discussions/81)
 
+### 全部使用HTTPS+Websocket [All HTTPS+Websocket](https://github.com/lejianwen/rustdesk-api/wiki/All-In-HTTPS-Websocket)
+
 # 关于后台Rustdesk指令[Rustdesk Command](https://github.com/lejianwen/rustdesk-api/wiki/Rustdesk-Command)
